@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        .card {
+            border-radius: 14px;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: scale(1.02);
+        }
+        .nolik-card {
+            border: 2px solid rgb(0, 111, 129);
+            background-color: rgb(105, 235, 255);
+        }
+        .simka-card {
+            border: 2px solid rgb(120, 0, 129);
+            background-color: rgb(230, 180, 255); /* Светлый фон для читаемости текста */
+        }
+        img {
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        p {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ФИКСИКИ</h1>
+
+    <div class="container">
+        <!-- Карточка Нолик -->
+        <a href="simka.html" class="card-link">
+            <div class="card nolik-card">
+                <h2>Нолик</h2>
+                <!-- Заглушка изображения, так как локального файла нет -->
+                <img src="https://placehold.co/150x200/67e8f9/0891b2?text=Nolik" height="200" width="150" alt="Нолик">
+                <p>Самый маленький и младший в своём классе, по человеческим меркам ему лет пять.</p>
+            </div>
+        </a>
+
+        <!-- Карточка Симка -->
+        <a href="neznay.html" class="card-link">
+            <div class="card simka-card">
+                <h2>Симка</h2>
+                <!-- Заглушка изображения, так как локального файла нет -->
+                <img src="https://placehold.co/150x200/d8b4fe/7e22ce?text=Simka" height="200" width="150" alt="Симка">
+                <p>У него меньше знаний и опыта, чем у Симки. Он не всегда задумывается о последствиях своих шалостей, из-за чего нередко попадает в непростые ситуации, выбраться из которых ему удаётся только с помощью друзей. Нолик уже успел нарушить одно из главных правил фиксиков: избегать контактов с людьми.</p>
+            </div>
+        </a>
+    </div>
+
+</body>
+</html>
+
